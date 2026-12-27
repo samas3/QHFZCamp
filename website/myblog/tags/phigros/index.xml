@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Phigros on My New Hugo Site</title>
+    <link>https://zcxjames.top/myblog/tags/phigros/</link>
+    <description>Recent content in Phigros on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Thu, 05 Feb 2026 22:46:02 +0800</lastBuildDate>
+    <atom:link href="https://zcxjames.top/myblog/tags/phigros/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Phigrjs</title>
+      <link>https://zcxjames.top/myblog/posts/phigrjs/</link>
+      <pubDate>Thu, 05 Feb 2026 22:46:02 +0800</pubDate>
+      <guid>https://zcxjames.top/myblog/posts/phigrjs/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://zcxjames.top/phigrjs&#34;&gt;Phigros模拟器&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

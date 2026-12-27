@@ -1,0 +1,18 @@
+baseURL = 'https://zcxjames.top/myblog/'
+languageCode = 'zh-cn'
+title = 'My New Hugo Site'
+theme = 'hyde'
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+[menu]
+  [[menu.main]]
+    name = "Categories"
+    url = "/categories/"
+    weight = 1
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 2
+[pagination]
+  pageSize = 10
